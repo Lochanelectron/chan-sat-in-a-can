@@ -1,0 +1,12 @@
+subsystem,allocated_g
+Shell,180
+Internal frame,100
+Avionics,90
+Wiring and RF,65
+Battery,120
+Parafoil,180
+Initial stabilization and harness,65
+Steering hardware,95
+Release hardware,55
+Impact protection,30
+Trim allowance,20

@@ -1,0 +1,2 @@
+# ESP32-S3 firmware bench bring-up
+The sketch is deliberately non-actuating and does not initialize radio transmission. It emits synthetic telemetry over USB for dashboard integration. Select the exact Heltec V3 board in Arduino IDE or use the PlatformIO environment below. Add sensor drivers only after verifying the board revision and wiring. Compile and upload on a bench with recovery hardware disconnected. No hardware build has been run in this chat.

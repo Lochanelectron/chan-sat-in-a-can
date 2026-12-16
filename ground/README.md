@@ -1,0 +1,2 @@
+# CHAN-CONTROL bench demo
+Run from the repository root: `python -m ground.demo` for a simulated A→CanSat→B relay, then `python -m ground.dashboard` for local browser results. `recovery_monitor.py` compares GNSS coordinates for recovery observation; no real reference location is configured. This is not a live serial reader, radio modem, autonomous navigation controller or full messaging web app. Implement physical transport after regulatory and flight safety review.

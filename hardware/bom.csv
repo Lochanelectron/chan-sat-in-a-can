@@ -1,0 +1,20 @@
+component,qty,total_inr,notes
+Heltec V3 ESP32-S3 SX1262,3,6900,flight plus 2 ground
+BMP390,1,1100,quote required
+BMP280,1,350,independent pressure sensor
+6/9 axis IMU breakout,1,850,exact device TBD
+MAX-M10S GNSS,1,1800,quote required
+GNSS antenna,1,400,matched
+microSD module and card,1,500,3.3V logic
+Protected 2S 2200mAh pack,1,750,approved pack
+Regulation and protection,1,850,separate rails
+Rated ram-air canopy,1,2500,supplier and qualification TBD
+Initial stabilization and harness,1,500,approval TBD
+Steering actuator allowance,2,1100,bench only until qualified
+Recovery release allowance,1,850,approved non-pyrotechnic
+Structure and supports,1,1600,packaging concept
+Carrier wiring connectors,1,800,prototype
+Matched radio antennas,3,600,approved band
+Ground power,2,700,USB power
+Compatible 2S charger,1,650,approved
+Contingency,1,1500,price variance and spares
