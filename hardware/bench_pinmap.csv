@@ -1,0 +1,11 @@
+module,signal,heltec_pin,notes
+BMP390,SDA,GPIO4,main I2C 100 kHz
+BMP390,SCL,GPIO5,main I2C 100 kHz
+ICM20948,SDA,GPIO4,main I2C 100 kHz
+ICM20948,SCL,GPIO5,main I2C 100 kHz
+BMP280,SDA,GPIO1,second I2C 100 kHz
+BMP280,SCL,GPIO2,second I2C 100 kHz
+MAX-M10S,TX,GPIO6,ESP RX
+MAX-M10S,RX,GPIO7,ESP TX optional for receive-only diagnostic
+All breakout modules,VCC,3V3,verify module supply and current limits
+All breakout modules,GND,GND,common reference
