@@ -1,0 +1,22 @@
+Scope,Part,Qty,Unit INR estimate,Total INR estimate
+Flight,Heltec WiFi LoRa 32 V3,1,2300,2300
+Flight,ESP32-S3 DevKitC-1,1,900,900
+Flight,BMP390 breakout,1,1100,1100
+Flight,BMP280 breakout,1,350,350
+Flight,ICM20948 breakout,1,850,850
+Flight,MAX-M10S breakout and antenna,1,2200,2200
+Flight,MicroSD breakout and card,1,500,500
+Flight,Protected 2S battery,1,750,750
+Flight,Logic buck module,1,450,450
+Flight,Servo bench BEC and harness,1,900,900
+Flight,MG90S servo allowance,5,250,1250
+Flight,Generic recovery materials,1,2200,2200
+Flight,Enclosure supports,1,1400,1400
+Flight,Prototype circular PCB,2,600,1200
+Flight,Connectors wiring protection,1,700,700
+Flight,Gyro experiment reserve,1,800,800
+Ground,Heltec V3,2,2300,4600
+Ground,Antennas and USB supplies,1,650,650
+Flight,2S charger,1,650,650
+Reserve,Contingency,1,1000,1000
+TOTAL,,,,24750

@@ -1,0 +1,1 @@
+Local layout graph and approximate inter-net copper geometry checks passed. Minimum spacing about 0.321 mm in the generated layout. 223 segments; 2 vias. Native KiCad DRC/ERC and actual module/power qualification not performed. No fabrication release.

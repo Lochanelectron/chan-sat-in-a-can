@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "CHAN") (type "KiCad") (uri "${KIPRJMOD}/CHAN.kicad_sym") (options "") (descr "CHAN connector symbols")))
