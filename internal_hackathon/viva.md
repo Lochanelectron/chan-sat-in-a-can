@@ -1,0 +1,20 @@
+# Viva preparation — eight deliverables
+1. Why two mechanisms? Rapid initial descent and slower final recovery are distinct PS requirements; independent mechanisms must be assessed for transition interference. Why parafoil? Potential lateral authority, but harder mass/packing and qualification than round canopy.
+2. Which mass in drag equation? Total suspended flight mass (assumed 1 kg), not the 300 g subsystem cap. Explain terminal force balance, projected area vs fabric area, density and drag-coefficient uncertainty. Parafoil generates lift; round-canopy drag equation cannot establish its sink rate. Ideal 600 m / 2 m/s = 300 s.
+3. Why non-pyrotechnic? PS explicitly prohibits hazardous explosives and pyrotechnic deployment. Electromechanical concept with independent safety review; no claim of qualified release. Opening shock and entanglement are major risks. What counts as deployment? Clarify command vs release vs inflation with judges.
+4. Why BMP390 + BMP280? Redundant pressure observations on separate buses; shared power/MCU are common-mode risks. GNSS for recovery position, not primary AGL. Why ESP32-S3? Retains main architecture, sufficient interfaces and diagnostic computation. GPIO is logic only; isolated actuator power and feedback need electrical validation.
+5. How protect electronics? Enclosed compartment, restrained battery and boards, protected connectors, static pressure vent rather than exposing avionics. Verify no trapping or pressure lag.
+6. Explain state diagram. Self-test → ascent → ejection observation → primary descent → secondary event observation → secondary descent → landed. Invalid measurements flag fault; no flight controller claimed. Why 600 ±10 difficult? At 20 m/s, 10 m is 0.5 s; latency and reference errors matter. AGL is relative to local ground, not GNSS MSL. Position accuracy does not prove landing accuracy.
+7. What does dashboard show? Replay altitude, phase, speed, history; planned GNSS fix age and last known location. UI is simulated, physical telemetry outside scope. Show dashboard and coordinate-monitor module from main for recovery observation.
+8. Why rounded edges? Avoid snagging ejection interface and stress concentrations; envelope fit must be checked against actual launcher. 140 × 360 mm concept leaves nominal clearance against maximum allowed dimensions.
+## Likely cross-questions
+- Can you guarantee 1–3 m/s? No; need measured canopy performance and qualification across approved conditions.
+- Is 300 g achieved? Allocation 280 g plus 20 g reserve, not measured. Main design must be revised if prototype exceeds cap.
+- What is 15g / 30g? Acceleration multipliers, nominal 147/294 N for 1 kg. Shock duration, structural interfaces and opening load are separate.
+- Why not rotor/glider? Added mechanical and transition complexity; choose only after evidence.
+- Why not add Starlink now? PS excludes unrelated subsystems; main retains communication mission.
+- Is precision landing compulsory? Targeted landing is an example in the PS, no numeric accuracy specified. Proposed as research objective, not a guarantee; safe containment first.
+- What if wind is excessive? Approved weather envelope and safe recovery plan are required; do not claim all coordinates reachable.
+- What is completed? Concept CAD, simplified calculations, synthetic dashboard, budget and design review; hardware, actual control, validated circuit and deployment remain open.
+## 90-second pitch
+Our concept uses two independent recovery stages to reconcile the fast initial descent and slow final recovery requirements. We retain ESP32-S3 and dual pressure sensing from CHAN-SAT. A steerable ram-air secondary is a conditional candidate for GPS-referenced recovery, benchmarked against a simpler round canopy. We allocate 280 g to recovery hardware and reserve 20 g, pending actual weighing. The dashboard demonstrates the state and altitude history using clearly marked synthetic data. Our main risks are canopy feasibility, transition interference, deployment tolerance and shock qualification; the next step is qualified hardware selection and supervised validation.
